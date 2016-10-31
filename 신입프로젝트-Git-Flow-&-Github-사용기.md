@@ -58,3 +58,10 @@ Github의 경우 Source Tree, Git Flow과 결부하여 `Pull Request`기능을 �
 - 마지막으로, conflict 없이 merge 가 완료되면 `Delete this branch` 버튼을 클릭함으로써 compare에 해당하는 branch를 삭제할 수 있습니다.
 
 ![](https://blog.newrelic.com/wp-content/uploads/pullrequestmerged-1024x65.png)
+
+
+# 참고사이트
+- https://blog.newrelic.com/2012/12/19/experimenting-with-github-pull-requests/
+- http://learnbranch.urigit.com/
+- http://nvie.com/posts/a-successful-git-branching-model/
+- http://wiki.nhnent.com/pages/viewpage.action?pageId=241224229
