@@ -100,6 +100,57 @@ Github의 경우 Source Tree, Git Flow과 결부하여 `Pull Request`기능을 �
 
 ## 2. 새로운 기능 추가
 
+- 우측 상단의 "깃 플로우" 버튼 클릭 후 "새 기능 시작" 버튼을 클릭
+
+![](https://camo.githubusercontent.com/947c49516664790fef2ee16cb57602af4dab81ea/687474703a2f2f696d6775722e636f6d2f766a6a6c3378782e6a7067)
+
+- 새로운 `feature` 브랜치를 생성할 수 있습니다.
+
+![](https://camo.githubusercontent.com/739b10892bf0eb7a6482946dde1446fdb2871d0e/687474703a2f2f696d6775722e636f6d2f573948695463322e6a7067)
+
+- 파일 상태 탭에서 변경 파일을 스테이지로 올릴 수 있습니다. 스테이지에 올린 파일에 대해서 commit을 수행하여 작업내용을 저장할 수 있습니다.
+
+![](https://camo.githubusercontent.com/1c6c5c63b6d1f38e36a9fda558f99afd1735e6e1/687474703a2f2f696d6775722e636f6d2f344f4b366449482e6a7067)
+
+- commit한 후의 모습입니다.
+
+![](https://camo.githubusercontent.com/edf7753048a67674faa43f15bdd46770d8c92a78/687474703a2f2f696d6775722e636f6d2f534f37446173582e6a7067)
+
+- `feature` 브랜치에 대해 상단의 "push" 버튼을 클릭하여 원격저장소에 push할 수 있습니다.
+
+![](https://camo.githubusercontent.com/3a7115c01d35b03a3ede0af6d6a4c6de32efed6b/687474703a2f2f696d6775722e636f6d2f4f6279387254412e6a7067)
+
+- Github Repository의 Pull requests탭에서 "New pull request" 버튼을 클릭합니다.
+
+![](https://camo.githubusercontent.com/9a1cf96a078fa82c232a8273ba290c5850f73d1c/687474703a2f2f696d6775722e636f6d2f6637716a4469562e6a7067)
+
+- base는 merge시 기준이 될 브랜치이며 compare는 merge 후 사라지게 될 브랜치 입니다. base에 `develop`으로 설정해주고 compare에 `feature`로 설정해줍니다. 하단에 base와 compare를 비교해 차이점을 확인할 수 있습니다.
+
+![](https://camo.githubusercontent.com/12c0cbe1db2974fe89b2eaacc9f87c5d8601ef72/687474703a2f2f696d6775722e636f6d2f766d42624d43502e6a7067)
+
+- 제목과 코멘트 부분을 적절히 채우고 "Create pull request" 버튼을 누릅니다.
+
+![](https://camo.githubusercontent.com/04f64f80ccf221cf471fd2488ae05c27f0f3fc2c/687474703a2f2f696d6775722e636f6d2f73314a62304b622e6a7067)
+
+- Conflict이 발생하지 않았다면 "This branch has no conflicts with the base branch"라는 메세지를 볼 수 있습니다.
+
+![](https://camo.githubusercontent.com/e4e24317eb9ec4034c397729c2dccf92803ff895/687474703a2f2f696d6775722e636f6d2f31737a5958554b2e6a7067)
+
+- 원격저장소의 관리자는 코멘트를 달아서 merge에 대한 의사를 표시할 수 있습니다.
+
+![](https://camo.githubusercontent.com/1d49539eebf32d1230d2bd02ec760c72f381bd10/687474703a2f2f696d6775722e636f6d2f66684d334d4e782e6a7067)
+
+- 관리자는 협의하여 merge하는 시점을 정할 수 있고, "Merge pull request" 버튼을 누름으로써 원격저장소에 merge를 수행할 수 있습니다. merge 후에는 "Delete branch"라는 버튼이 생겨 compare인 `feature` 브랜치를 삭제할 수 있습니다.
+
+![](https://camo.githubusercontent.com/6e6a80ba65ba1016f5f9e4b68f434fadce100d3c/687474703a2f2f696d6775722e636f6d2f6c65304b6b41342e6a7067)
+
+- Source Tree에 반영된 모습입니다. merge 후에 해당 브랜치를 삭제하도록 합니다.
+
+![](https://camo.githubusercontent.com/262cce87243732867b9089124af13c5851d34427/687474703a2f2f696d6775722e636f6d2f5a6e48457652522e6a7067)
+
+## 3. 새 릴리즈 추가
+
+
 
 # 참고사이트
 - https://blog.newrelic.com/2012/12/19/experimenting-with-github-pull-requests/
