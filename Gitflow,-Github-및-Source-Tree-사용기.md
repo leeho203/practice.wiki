@@ -184,7 +184,7 @@ Github의 경우 Source Tree, Git Flow과 결부하여 `Pull Request`기능을 �
 
 - 릴리즈 할 준비가 완료되었으면 우측 상단의 "깃 플로우"를 클릭한 후 "핫픽스 마무리" 버튼을 클릭합니다.
 
-![](https://camo.githubusercontent.com/44284103037744b224a97c937cfa7a6e89c32d72/687474703a2f2f696d6775722e636f6d2f595368756146582e6a7067)
+![](http://i.imgur.com/uNdgtlC.png)
 
 - "핫픽스 마무리" 버튼을 클릭하면 Source Tree에서 자동으로 `develop`과 `master`에 `hotfix`를 동시에 merge 해줍니다.
 
