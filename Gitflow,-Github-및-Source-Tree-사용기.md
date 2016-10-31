@@ -150,7 +150,27 @@ Github의 경우 Source Tree, Git Flow과 결부하여 `Pull Request`기능을 �
 
 ## 3. 새 릴리즈 추가
 
+- 우측 상단의 "깃 플로우" 버튼 클릭 후 "새 릴리즈 시작" 버튼을 클릭
 
+![](https://camo.githubusercontent.com/947c49516664790fef2ee16cb57602af4dab81ea/687474703a2f2f696d6775722e636f6d2f766a6a6c3378782e6a7067)
+
+- 릴리즈 명으로 브랜치가 하나 생겨납니다.
+
+![](https://camo.githubusercontent.com/6bf22676b60952be6ed5f20300123f3829926916/687474703a2f2f696d6775722e636f6d2f676162784744412e6a7067)
+
+- 릴리즈 할 준비가 완료되었으면 우측 상단의 "깃 플로우"를 클릭한 후 "릴리즈 마무리" 버튼을 클릭합니다.
+
+![](https://camo.githubusercontent.com/292f683fb25fca9d4288532667eb0b9c1ff927ce/687474703a2f2f696d6775722e636f6d2f7977324b4576312e6a7067)
+
+- "릴리즈 마무리"를 클릭하게 되면 Source Tree에서 자동으로 `develop`과 `master`에 태그를 달아 merge를 하고 `release` 브랜치 삭제까지 완료해줍니다.
+
+![](https://camo.githubusercontent.com/d519b1aff2e87b8ea54b76ecd0a356e0ed0d865e/687474703a2f2f696d6775722e636f6d2f64624e613074612e6a7067)
+
+![](https://camo.githubusercontent.com/c3013c5cb144da0ca4611c3c13aa9d7fe3750669/687474703a2f2f696d6775722e636f6d2f6b786c44414c492e6a7067)
+
+- 그 후, develop과 master, tag를 모두 push합니다.
+
+![](https://camo.githubusercontent.com/08f77291754ffae6fac85cf73cb342f3aba124da/687474703a2f2f696d6775722e636f6d2f6a386b6f5a43692e6a7067)
 
 # 참고사이트
 - https://blog.newrelic.com/2012/12/19/experimenting-with-github-pull-requests/
