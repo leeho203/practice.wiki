@@ -1,0 +1,108 @@
+# Gitflow와 Github 사용기
+
+## 1. Git Flow의 흐름
+Git Flow는 Work Flow 형태를 정립하기 위한 브랜칭 전략입니다. 중심이 되는 브랜치는 `master`와 `develop`이며 이 두 개의 브랜치는 무조건 존재하여야 합니다. `master`는 최종 릴리즈한 안정화 버젼을 위한 브랜치이고, `develop`은 다음 릴리즈를 위해 개발 중인 최신 버젼의 브랜치 입니다.
+또한, `feature`는 특정 기능 개발을 위한 브랜치이며, `release`는 릴리즈 점검을 위한 브랜치, `hotfix`는 긴급 버그 픽스를 위한 브랜치입니다.
+
+![](http://nvie.com/img/git-model@2x.png)
+
+## 2. Master Branch와 Develop Branch
+- 지속적으로 존재하는 두 개의 중심 브랜치
+- master는 최종 배포 완료 상태의 소스코드를 반영하는 브랜치입니다. 
+- develop은 다음 릴리즈를 위한 최신 개발 변경사항을 반영하는 브랜치입니다.
+- develop이 안정화되고 릴리즈 될 준비가 되었다면 develop의 내용이 master에 머지됩니다.
+
+![](http://nvie.com/img/main-branches@2x.png)
+
+
+## 3. Feature Branch
+![](http://nvie.com/img/fb@2x.png)
+- 브랜치 나오는 곳 : `develop`
+- 브랜치가 들어가는 곳 : `develop`
+- 이름 지정 : `feature-*`
+- 새로운 기능을 추가하는 브랜치입니다. 머지를 할때, `feature`의 이력관리를 위해 `git merge --no-ff [branch]`를 이용하여 브랜치에서 머지가 되었음을 기록으로 남겨두기를 권장합니다.
+
+![](http://nvie.com/img/merge-without-ff@2x.png)
+
+- 기능 개발이 완료되면 `develop` 브랜치에 merge하고 `feature` 브랜치는 삭제됩니다.
+
+## 4. Release Branch
+- 브랜치 나오는 곳 : `develop`
+- 브랜치가 들어가는 곳 : `develop`, `master`
+- 이름 지정 : `release-*`
+- 새로운 릴리즈를 위한 브랜치입니다. 지금까지 개발한 기능들을 묶어 `develop` 브랜치에서 `release` 브랜치를 따내고, `develop` 브랜치에서는 다음번 릴리즈에서 사용할 기능을 추가합니다. `release` 브랜치에는 긴급 버그 픽스에 대한 부분만 커밋하게되고, 최종적으로 릴리즈가 준비되었다고 생각하면 `master`로 머지를 진행합니다. 이때도 `--no-ff` 옵션을 이용하여 머지하였음을 남깁니다.
+
+## 5. Hotfix Branch
+- 브랜치 나오는 곳 : `master`
+- 브랜치가 들어가는 곳 : `develop`, `master`
+- 이름 지정 : `hotfix-*`
+- 배포가 완료된 버젼인 `master`에서 발생한 버그를 긴급하게 수정하기 위해서 이용하는 브랜치입니다. 버그 픽스가 끝나면 `develop`, `master` 브랜치에 동시에 merge시키고 `hotfix` 브랜치는 삭제합니다. 
+
+![](http://nvie.com/img/hotfix-branches@2x.png)
+
+
+## 6. Github 사용기
+Github의 경우 Source Tree, Git Flow과 결부하여 `Pull Request`기능을 주로 이용하였습니다.
+
+## 7. Pull Request
+- `Pull Request`란 `feature`, `release`, `hotfix` 브랜치를 이용한 소스코드의 변경사항을 Github 원격저장소의 관리자에게 허락받아 `master`, `develop`와 같은 다른 브랜치에 merge를 요청하는 기능입니다.
+- `Create pull request` 버튼을 클릭합니다
+
+![](http://blog.axisj.com/wp-content/uploads/2015/07/scr37-1017x1024.png)
+
+- 상단의 compare는 merge할 대상이며, base는 compare에 의해 merge를 당할 대상입니다. 즉, compare를 base에 합친다는 의미입니다. Title과 Comment 부분에 pull request에 대한 내용을 적습니다.
+
+![](http://blog.axisj.com/wp-content/uploads/2015/07/scr38-1017x1024.png)
+
+- pull request를 하게 되면 원격저장소의 관리자는 `Merge pull request` 버튼을 클릭하여 해당 pull request에 대한 merge 여부를 결정할 수 있습니다. 원격저장소의 관리자가 여러 명일 경우 전체 관리자의 '좋아요' 버튼을 받아서 merge를 결정할 수도 있습니다.
+
+![](https://blog.newrelic.com/wp-content/uploads/addedacommit-1024x768.png)
+
+- 마지막으로, conflict 없이 merge 가 완료되면 `Delete this branch` 버튼을 클릭함으로써 compare에 해당하는 branch를 삭제할 수 있습니다.
+
+![](https://blog.newrelic.com/wp-content/uploads/pullrequestmerged-1024x65.png)
+
+# Source Tree와 Git Flow
+
+## 1. Source Tree에서 Git Flow 적용방법
+
+- 초기화면
+
+![](https://camo.githubusercontent.com/64df38ea710d1c9f1a3a7198fc705f03324691ca/687474703a2f2f696d6775722e636f6d2f315849664347492e6a7067)
+
+- 저장소 생성 창
+
+![](https://camo.githubusercontent.com/9c297d9cd45dd078fba8708e1c0db75281819a8c/687474703a2f2f696d6775722e636f6d2f4d7335484d794b2e6a7067)
+
+- 저장소 생성 후
+
+![](https://camo.githubusercontent.com/9c297d9cd45dd078fba8708e1c0db75281819a8c/687474703a2f2f696d6775722e636f6d2f4d7335484d794b2e6a7067)
+
+- Git Flow를 사용하려면 우측 상단의 "깃 플로우" 버튼을 클릭합니다.
+
+![](https://camo.githubusercontent.com/375db8e5a0f96ee22fbe7f2e44558c02b18c8045/687474703a2f2f696d6775722e636f6d2f4563475069704e2e6a7067)
+
+- 이미 Git Flow 작업중이던 파일은 `master`까지 받아와야 Git Flow 적용이 가능합니다.
+
+![](https://camo.githubusercontent.com/6b928b594343a2409039a947a8a1c615beff8b3c/687474703a2f2f696d6775722e636f6d2f43714f55304a442e6a7067)
+
+- `origin/master` 브랜치로 체크아웃해서 해당 브랜치를 받아옵니다.
+
+![](https://camo.githubusercontent.com/52d2fdc7887e0355391f9503c40220c81d78bbf5/687474703a2f2f696d6775722e636f6d2f3539713345366d2e6a7067)
+
+- 처음으로 Git Flow를 적용했다면 default branch를 `develop`으로 변경해야 합니다.
+
+![](https://camo.githubusercontent.com/35b445abea42a8104dad54cbe89e32b799c40fd6/687474703a2f2f696d6775722e636f6d2f6c5058366b33382e6a7067)
+
+- "확인" 버튼을 누르면 Git Flow가 셋팅됩니다.
+
+![](https://camo.githubusercontent.com/e8fcfa6c20179921fa44597a392d2aac7ab4076c/687474703a2f2f696d6775722e636f6d2f447741725971432e6a7067)
+
+## 2. 새로운 기능 추가
+
+
+# 참고사이트
+- https://blog.newrelic.com/2012/12/19/experimenting-with-github-pull-requests/
+- http://learnbranch.urigit.com/
+- http://nvie.com/posts/a-successful-git-branching-model/
+- http://wiki.nhnent.com/pages/viewpage.action?pageId=241224229
