@@ -168,9 +168,29 @@ Github의 경우 Source Tree, Git Flow과 결부하여 `Pull Request`기능을 �
 
 ![](https://camo.githubusercontent.com/c3013c5cb144da0ca4611c3c13aa9d7fe3750669/687474703a2f2f696d6775722e636f6d2f6b786c44414c492e6a7067)
 
-- 그 후, develop과 master, tag를 모두 push합니다.
+- 그 후, `develop`과 `master`, `tag`를 모두 push합니다.
 
 ![](https://camo.githubusercontent.com/08f77291754ffae6fac85cf73cb342f3aba124da/687474703a2f2f696d6775722e636f6d2f6a386b6f5a43692e6a7067)
+
+## 4. 새 핫픽스 추가
+
+- 우측 상단의 "깃 플로우" 버튼 클릭 후 "새 핫픽스 시작" 버튼을 클릭
+
+![](https://camo.githubusercontent.com/947c49516664790fef2ee16cb57602af4dab81ea/687474703a2f2f696d6775722e636f6d2f766a6a6c3378782e6a7067)
+
+- 핫픽스 명으로 브랜치가 생성됩니다.
+
+![](https://camo.githubusercontent.com/6ac7ee27f8b2fc167be279f55da3f5e87fda9881/687474703a2f2f696d6775722e636f6d2f3333694d7a6f4e2e6a7067)
+
+- 릴리즈 할 준비가 완료되었으면 우측 상단의 "깃 플로우"를 클릭한 후 "핫픽스 마무리" 버튼을 클릭합니다.
+
+![](https://camo.githubusercontent.com/44284103037744b224a97c937cfa7a6e89c32d72/687474703a2f2f696d6775722e636f6d2f595368756146582e6a7067)
+
+- "핫픽스 마무리" 버튼을 클릭하면 Source Tree에서 자동으로 `develop`과 `master`에 `hotfix`를 동시에 merge 해줍니다.
+
+![](https://camo.githubusercontent.com/44284103037744b224a97c937cfa7a6e89c32d72/687474703a2f2f696d6775722e636f6d2f595368756146582e6a7067)
+
+- 그 후, `develop`과 `master`를 모두 push합니다.
 
 # 참고사이트
 - https://blog.newrelic.com/2012/12/19/experimenting-with-github-pull-requests/
