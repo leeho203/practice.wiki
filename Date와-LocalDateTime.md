@@ -26,3 +26,8 @@ public class DateTimeTest {
 }
 
 ```
+
+java `Date`타입을 mysql `DateTime`타입으로 변경하기
+1. mysql에서 `STR_TO_DATE()`, `DATE_FORMAT()` 함수쓰기
+2. mybatis에서 resultMap property의 `jdbc_type` 조정
+3. java에서 `jodaTime` 쓰기
