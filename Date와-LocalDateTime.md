@@ -31,6 +31,6 @@ public class DateTimeTest {
 
 1. mysql에서 `STR_TO_DATE()`, `DATE_FORMAT()` 함수쓰기
 
-2. mybatis에서 resultMap property의 `jdbc_type` 조정
+2. mybatis에서 `jdbcType` property 조정
 
 3. java에서 `jodaTime` 쓰기
