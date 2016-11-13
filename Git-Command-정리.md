@@ -62,10 +62,10 @@
 - `git reset 커밋` : 대상 커밋 이후에 생긴 모든 커밋을 취소. 하지만 커밋과 함께 변경된 내역은 로컬 저장소에 남겨둠
 - `git reset --soft 커밋` : 현재 상태를 그대로 커밋만 되돌림
 - `git reset --hard 커밋` : 대상 커밋 이후에 생긴 모든 커밋과 변경내역을 대상 커밋 시점으로 되돌림
-- `git reset --soft HEAD~~~ : 현재 상태를 그대로 전전 커밋으로 되돌림
-- `git reset --[soft/mixed/hard] ORIG_HEAD : git reset 명령으로 지운 커밋을 되돌림
-- `git checkout HEAD -- [파일 이름] : [파일 이름]의 파일을 최종 커밋 시점으로 되돌림
-- `git checkout -- [파일 이름] : [파일 이름]의 파일을 git add [파일 이름] 실행한 후 시점으로 되돌림
+- `git reset --soft HEAD~~~` : 현재 상태를 그대로 전전 커밋으로 되돌림
+- `git reset --[soft/mixed/hard] ORIG_HEAD` : git reset 명령으로 지운 커밋을 되돌림
+- `git checkout HEAD -- [파일 이름]` : [파일 이름]의 파일을 최종 커밋 시점으로 되돌림
+- `git checkout -- [파일 이름]` : [파일 이름]의 파일을 git add [파일 이름] 실행한 후 시점으로 되돌림
 
 ***
 - `git tag [태그 이름]` : 가장 최근 커밋에 [태그 이름]에 해당하는 태그를 붙임 (light weight 형태)
