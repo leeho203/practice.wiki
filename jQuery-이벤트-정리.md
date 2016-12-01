@@ -162,6 +162,8 @@
 
 - `event.preventDefault()`는 a태그의 기본 이벤트를 제거할 때 주로 사용
 - `event.stopPropagation()`는 상위 태그로 이벤트가 전달되는 이벤트 버블링을 막을 때 사용
+- jQuery에서 `return false;`는 `event.preventDefault()`와 `event.stopPropagation()`를 한번에 적용하는 방법으로 쓸 수 있음
+- javascript에서 `return false;`는 `event.preventDefault()`만을 의미
 
 ### 5. 이벤트 강제 발생
 - `trigger()` 메서드는 이벤트를 강제로 발생시킵니다
