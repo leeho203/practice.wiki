@@ -158,4 +158,66 @@
 | event.pageX | 브라우저 화면을 기준으로 한 마우스의 X좌표 위치 |
 | event.pageY | 브라우저 화면을 기준으로 한 마우스의 Y좌표 위치 |
 | event.preventDefault() | 기본 이벤트 제거 |
-| event.stopPropagation() | 이벤트 전달 제거 |
+| event.stopPropagation() | 이벤트 버블링 제거 |
+
+- `event.preventDefault()`는 a태그의 기본 이벤트를 제거할 때 주로 사용
+- `event.stopPropagation()`는 상위 태그로 이벤트가 전달되는 이벤트 버블링을 막을 때 사용
+
+### 5. 이벤트 강제 발생
+- `trigger()` 메서드는 이벤트를 강제로 발생시킵니다
+    - `$(selector).trigger(eventName)`
+    - `$(selector).trigger(eventName, data)` : data는 일반적으로 배열을 집어넣음
+
+```javascript
+<html>
+<head>
+<style>
+</style>
+<script src="https://code.jquery.com/jquery-1.12.4.min.js"></script>
+<script>
+    $(document).ready(function(){
+        $('h1').click(function(){
+            $(this).html(function(index, html){
+                return html + '*'; 
+            });
+        });
+        
+        setInterval(function(){
+            $('h1').last().trigger('click');
+        }, 1000);
+    });
+</script>
+</head>
+<body>
+    <h1>Start : </h1>
+    <h1>Start : </h1>
+</body>
+</html>
+```
+
+```javascript
+<html>
+<head>
+<style>
+</style>
+<script src="https://code.jquery.com/jquery-1.12.4.min.js"></script>
+<script>
+    $(document).ready(function(){
+        $('h1').click(function(event, data1, data2){
+            alert(data1 + ' : ' + data2);
+        });
+        
+        $('h1:eq(1)').trigger('click', [273, 52]);
+        $('h1').eq(1).trigger('click', [273, 52]);
+        $('h1').filter(':eq(1)').trigger('click', [273, 52]);
+        
+    });
+</script>
+</head>
+<body>
+    <h1>Start : </h1>
+    <h1>Start : </h1>
+</body>
+</html>
+```
+
