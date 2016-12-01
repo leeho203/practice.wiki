@@ -71,3 +71,80 @@
 </body>
 </html>
 ```
+
+### 2. 이벤트 연결 제거
+
+- `off()` 메서드는 다음 형태로 사용합니다
+    - `$(selector).off();` : 모든 이벤트 제거
+    - `$(selector).off(eventName);` : 특정 이벤트와 관련된 모든 이벤트 제거
+    - `$(selector).off(eventName, function(){ });` : 특정 이벤트 리스너 제거
+
+```javascript
+<html>
+<head>
+<style>
+    .reverse{
+        background:black;
+        color:white;
+    }
+</style>
+<script src="https://code.jquery.com/jquery-1.12.4.min.js"></script>
+<script>
+    $(document).ready(function(){
+        $('h1').click(function(){
+            $(this).html('CLICK');
+            $(this).off();
+        });
+    });
+</script>
+</head>
+<body>
+    <h1>Header-0</h1>
+    <h1>Header-1</h1>
+    <h1>Header-2</h1>
+</body>
+</html>
+```
+
+### 3. 매개변수 context
+- `$(selector, context)` : context 매개변수는 selector가 적용하는 범위를 한정
+- `$(selector).find(selector)` 형태로도 쓸 수 있음
+
+```javascript
+<html>
+<head>
+<style>
+    * {margin:0px; padding:0px;}
+    div{
+        margin:5px; padding:3px;
+        border:3px solid black;
+        border-radius:10px;
+    }
+</style>
+<script src="https://code.jquery.com/jquery-1.12.4.min.js"></script>
+<script>
+    $(document).ready(function(){
+        $('div').click(function(){
+            var header = $('h1', this).text();
+            var paragraph = $('p', this).text();
+            alert(header + ' : ' + paragraph + '\n');
+        });
+    });
+</script>
+</head>
+<body>
+    <div>
+        <h1>Header 1</h1>
+        <p>Paragraph 1</p>
+    </div>
+    <div>
+        <h1>Header 2</h1>
+        <p>Paragraph 2</p>
+    </div>
+    <div>
+        <h1>Header 3</h1>
+        <p>Paragraph 3</p>
+    </div>
+</body>
+</html>
+```
