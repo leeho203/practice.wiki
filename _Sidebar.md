@@ -1,6 +1,8 @@
 - [[자바]]
     - [자바 열거형](https://github.com/leeho203/practice/wiki/%EC%9E%90%EB%B0%94-%EC%97%B4%EA%B1%B0%ED%98%95)
     - [자바 쓰레드](https://github.com/leeho203/practice/wiki/%EC%9E%90%EB%B0%94-%EC%93%B0%EB%A0%88%EB%93%9C)
+- [[스프링]]
+    - [AOP](https://github.com/leeho203/practice/wiki/%EC%8A%A4%ED%94%84%EB%A7%81-AOP)
 - [[자바스크립트]]
     - [자바스크립트 객체](https://github.com/leeho203/practice/wiki/%EC%9E%90%EB%B0%94%EC%8A%A4%ED%81%AC%EB%A6%BD%ED%8A%B8-%EA%B0%9D%EC%B2%B4-%EC%A0%95%EB%A6%AC)
     - [자바스크립트 생성자](https://github.com/leeho203/practice/wiki/%EC%9E%90%EB%B0%94%EC%8A%A4%ED%81%AC%EB%A6%BD%ED%8A%B8-%EC%83%9D%EC%84%B1%EC%9E%90-%ED%95%A8%EC%88%98-%EC%A0%95%EB%A6%AC)
