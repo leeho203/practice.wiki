@@ -83,8 +83,10 @@
 
 ***
 - `git stash` : stage에 올라가있는 커밋되지 않은 변경내역을 stash라는 임시 공간에 저장
-- `git stash pop` : stash에 마지막으로 저장된 변경 내역을 현재 브랜치에 적용
+- `git stash apply` : stash에 마지막으로 저장된 변경 내역을 현재 브랜치에 적용
+- `git stash apply --index` : stash에 마지막으로 저장된 변경 내역을 현재 브랜치에 적용 (stage에 있는 상태까지 복원)
+- `git stash show -p [stash 이름] | git apply -R` : 적용된 stash 되돌리기
+- `git stash pop` : `git stash apply`와 `git stash drop`을 수행한 결과와 같음
 - `git stash list` : stash에 저장된 변경 내역의 목록 출력
-- `git stash drop` : 마지막으로 저장된 변경 내역을 삭제
-
+- `git stash drop` : stash에 마지막으로 저장된 변경 내역을 삭제
 ***
