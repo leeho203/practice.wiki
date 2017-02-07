@@ -89,4 +89,5 @@
 - `git stash pop` : `git stash apply`와 `git stash drop`을 수행한 결과와 같음
 - `git stash list` : stash에 저장된 변경 내역의 목록 출력
 - `git stash drop` : stash에 마지막으로 저장된 변경 내역을 삭제
+- `git stash branch [브랜치 이름]` : stash할 당시의 커밋을 checkout한 후 새로운 브랜치를 만들고 stash를 해당 브랜치에 적용
 ***
