@@ -91,3 +91,6 @@
 - `git stash drop` : stash에 마지막으로 저장된 변경 내역을 삭제
 - `git stash branch [브랜치 이름]` : stash할 당시의 커밋을 checkout한 후 새로운 브랜치를 만들고 stash를 해당 브랜치에 적용
 ***
+- `git cherry-pick [Commit ID]` : 특정 Commit을 새로운 Commit으로 가져와서 현재 브랜치에 덧붙인다. 먼저 작성한 Commit이 우선한다.
+
+***
