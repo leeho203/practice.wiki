@@ -15,4 +15,4 @@
 - [[WAS]]
     - [Session Clustering](https://github.com/leeho203/practice/wiki/%EC%84%B8%EC%85%98-%ED%81%B4%EB%9F%AC%EC%8A%A4%ED%84%B0%EB%A7%81-%EC%B0%B8%EA%B3%A0%EC%9E%90%EB%A3%8C)
 - [[인공신경망(딥러닝)]]
-    - [확률적 경사 하강법](https://github.com/leeho203/practice/wiki/%EC%8B%A0%EA%B2%BD%EB%A7%9D-%ED%95%99%EC%8A%B5-%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98-:-%ED%99%95%EB%A5%A0%EC%A0%81-%EA%B2%BD%EC%82%AC-%ED%95%98%EA%B0%95%EB%B2%95(Stochastic-Gradient-Descent)
+    - [확률적 경사 하강법](https://github.com/leeho203/practice/wiki/%EC%8B%A0%EA%B2%BD%EB%A7%9D-%ED%95%99%EC%8A%B5-%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98-:-%ED%99%95%EB%A5%A0%EC%A0%81-%EA%B2%BD%EC%82%AC-%ED%95%98%EA%B0%95%EB%B2%95(Stochastic-Gradient-Descent))
